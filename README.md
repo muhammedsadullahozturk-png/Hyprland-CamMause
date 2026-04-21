@@ -13,7 +13,7 @@ Bu proje, CachyOS (Arch Linux) ve Hyprland (Wayland) üzerinde çalışan, kamer
 
     Sıfırlama Hilesi (Reset Hack): Wayland'deki koordinat kaymalarını önlemek için -9999 resetleme yöntemi kullanılmıştır.
 
-🛠️ Gereksinimler
+Gereksinimler
 
 Projenin çalışması için sisteminizde aşağıdaki paketlerin yüklü olması gerekir:
 
@@ -25,7 +25,7 @@ Projenin çalışması için sisteminizde aşağıdaki paketlerin yüklü olmas�
 
   wlrctl (Tıklama işlemleri için)
 
-🚀 Kurulum ve Çalıştırma
+ Kurulum ve Çalıştırma
 
     Sistem Paketlerini Kurun:
     Bash
@@ -43,19 +43,19 @@ Projenin çalışması için sisteminizde aşağıdaki paketlerin yüklü olmas�
 
     python main.py
 
-🎮 Kullanım
+Kullanım
 
-    Kameraya mavi bir kapak veya benzeri bir renkli nesne gösterin.
+  -  Kameraya mavi bir kapak veya benzeri bir renkli nesne gösterin.
+    
+  -  Nesneyi hareket ettirdikçe fare imleci ekranda hareket edecektir.
 
-    Nesneyi hareket ettirdikçe fare imleci ekranda hareket edecektir.
+  -  Nesneyi kameraya doğru yaklaştırdığınızda (alan büyüdüğünde) sol tıklama gerçekleşir.
 
-    Nesneyi kameraya doğru yaklaştırdığınızda (alan büyüdüğünde) sol tıklama gerçekleşir.
+  -  Çıkış yapmak için görüntü penceresi üzerindeyken 'q' tuşuna basın.
 
-    Çıkış yapmak için görüntü penceresi üzerindeyken 'q' tuşuna basın.
-
-🔧 Teknik Detaylar (Mühendislik Notları)
+Teknik Detaylar (Mühendislik Notları)
 
 Proje içerisinde fare hareketleri, bağıl (relative) hareketleri mutlak (absolute) konuma çeviren bir mantıkla çalışır. hyprctl dispatch movecursor -9999 -9999 komutuyla imleç önce sol üst köşeye çekilir, ardından hedeflenen piksel değerine kadar itilir. Bu yöntem, Wayland'in güvenlik kısıtlamalarını aşmak için geliştirilmiş hibrit bir çözümdür.
 Geliştirici
 
-    Muhammed Sadullah Öztürk - Fırat Üniversitesi Bilgisayar Mühendisliği Öğrencisi
+**Muhammed Sadullah Öztürk - Fırat Üniversitesi Bilgisayar Mühendisliği Öğrencisi**
